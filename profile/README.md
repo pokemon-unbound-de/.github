@@ -2,7 +2,7 @@
 
 Fan-Übersetzung von Pokémon Unbound ins Deutsche, mit den offiziellen deutschen Pokémon-Begriffen. Nur Patches, keine ROMs.
 
-- **Linie 2.x: [v2.1.2](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.2) für Unbound 2.1.1.1** (aktuelle Unbound-Version) und **Linie 1.x: [v1.1.2](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.2) für Unbound 1.0.1**, beide final
+- **Linie 2.x: [v2.1.3](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/port-v2.1.3) für Unbound 2.1.1.1** (aktuelle Unbound-Version) und **Linie 1.x: [v1.1.3](https://github.com/pokemon-unbound-de/pokemon-unbound-de/releases/tag/v1.1.3) für Unbound 1.0.1**, beide final
 - **Im Browser patchen:** [patch.pokemonunboundde.studio](https://patch.pokemonunboundde.studio/) (deine ROM wird nicht hochgeladen)
 - **Projekt und Anleitung:** [pokemon-unbound-de](https://github.com/pokemon-unbound-de/pokemon-unbound-de)
 - **Community:** [Discord](https://discord.gg/fSkhHppgcv) · [Glyphwerk International](https://discord.gg/f57UWx5xPc) (weitere Hacks, alle Sprachen) · [Wiki](https://unboundwiki.de)
@@ -11,6 +11,6 @@ Gebaut und geprüft mit **[Glyphwerk](https://github.com/glyphwerk/glyphwerk)**,
 
 ---
 
-**English:** German fan translation of Pokémon Unbound, finished: v2.1.2 for Unbound 2.1.1.1 and v1.1.2 for Unbound 1.0.1. Patch-only, no ROMs. Built with Glyphwerk, our open GBA localization toolkit.
+**English:** German fan translation of Pokémon Unbound, finished: v2.1.3 for Unbound 2.1.1.1 and v1.1.3 for Unbound 1.0.1. Patch-only, no ROMs. Built with Glyphwerk, our open GBA localization toolkit.
 
 Inoffizielles Fanprojekt, nicht mit den Rechteinhabern verbunden.
